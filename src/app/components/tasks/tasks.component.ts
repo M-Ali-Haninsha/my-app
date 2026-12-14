@@ -3,9 +3,10 @@ import { Task } from '../../Task'
 import { TaskService } from 'src/app/services/task.service';
 import { FormControl, FormGroup } from '@angular/forms';
 @Component({
-  selector: 'app-tasks',
-  templateUrl: './tasks.component.html',
-  styleUrls: ['./tasks.component.css']
+    selector: 'app-tasks',
+    templateUrl: './tasks.component.html',
+    styleUrls: ['./tasks.component.css'],
+    standalone: false
 })
 
 export class TasksComponent {

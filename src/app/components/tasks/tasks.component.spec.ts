@@ -1,4 +1,5 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { appTestingModule } from 'src/testing/test-setup';
 
 import { TasksComponent } from './tasks.component';
 
@@ -8,7 +9,7 @@ describe('TasksComponent', () => {
 
   beforeEach(() => {
     TestBed.configureTestingModule({
-      declarations: [TasksComponent]
+      ...appTestingModule
     });
     fixture = TestBed.createComponent(TasksComponent);
     component = fixture.componentInstance;

@@ -4,9 +4,10 @@ import { UiService } from 'src/app/services/ui.service';
 import { Subscription } from 'rxjs';
 
 @Component({
-  selector: 'app-add-task',
-  templateUrl: './add-task.component.html',
-  styleUrls: ['./add-task.component.css']
+    selector: 'app-add-task',
+    templateUrl: './add-task.component.html',
+    styleUrls: ['./add-task.component.css'],
+    standalone: false
 })
 export class AddTaskComponent  {
   @Output() onAddTask: EventEmitter<Task> = new EventEmitter()

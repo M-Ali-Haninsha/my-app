@@ -1,4 +1,5 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { appTestingModule } from 'src/testing/test-setup';
 
 import { ButtonComponent } from './button.component';
 
@@ -8,7 +9,7 @@ describe('ButtonComponent', () => {
 
   beforeEach(() => {
     TestBed.configureTestingModule({
-      declarations: [ButtonComponent]
+      ...appTestingModule
     });
     fixture = TestBed.createComponent(ButtonComponent);
     component = fixture.componentInstance;

@@ -1,4 +1,6 @@
-<footer *ngIf="hasRoute('/')">
+@if (hasRoute('/')) {
+  <footer>
     <p>this is footer</p>
     <a routerLink="/about">about</a>
-</footer>
+  </footer>
+}
